@@ -1,0 +1,39 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.navbar{
+    background-color: #000000; 
+    position: sticky ;  
+    top: 0;
+    z-index: 10000 ;
+    padding: 15px 0;  
+    width: 100%;
+}
+.navbar div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+#brand-logo{
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 30px;
+    text-decoration: none;
+}
+.nav-links{
+    list-style: none;
+    display: flex;
+    color: #ffffff;
+    text-decoration: none; 
+}
+.nav-linksi a{
+    color: #ffffff;
+    text-decoration: none;
+}
+.nav-links li{
+    margin-left: 20px;
+}
